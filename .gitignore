@@ -1,0 +1,27 @@
+# .gitignore
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.venv
+
+# IDE
+.vscode/
+.idea/
+
+# Artifacts
+results/
+outputs/
+wandb/
+mlruns/
+tmp/
+
+# Sensitive
+secrets.*
+.env.*
